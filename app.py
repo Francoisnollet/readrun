@@ -30,7 +30,41 @@ NOMS_TACHES = {
     "synthetiser": "synthétiser",
 }
 
-AVERTISSEMENT_RELECTURE = "Relis chaque correction : le programme vérifie la forme des mots, pas leur sens."
+# Charte graphique : ce que le thème (.streamlit/config.toml) ne sait pas régler.
+# - titres en Cambria, comme le document d'architecture ; texte courant en Calibri ;
+#   chaque police a un repli si elle n'est pas installée sur l'ordinateur ;
+# - séparateurs et cadres (encadré « Notes ») en bleu ciel ;
+# - légendes en gris bleuté, plus discrètes que le texte courant.
+# Les encadrés d'alerte (st.warning, st.error) ne sont pas recolorés : la lisibilité prime.
+# Le préfixe .stApp rend chaque règle prioritaire sur le style par défaut de Streamlit.
+STYLE_CHARTE = """
+<style>
+.stApp h1, .stApp h2, .stApp h3 { font-family: Cambria, Georgia, serif; color: #02314D; }
+.stApp p, .stApp li, .stApp label, .stApp input, .stApp textarea, .stApp button {
+    font-family: Calibri, Arial, sans-serif;
+}
+.stApp hr, .stApp details { border-color: #5F99A4; }
+.stApp [data-testid="stCaptionContainer"] { color: #6B7C88; }
+/* Logotype : « read » en bleu nuit, « run » en blanc dans une pastille rouge.
+   Aucune taille fixée : le titre garde la taille d'un titre Streamlit. */
+.stApp .readrun-titre { font-family: Cambria, Georgia, serif; font-weight: 700; color: #02314D; }
+.readrun-pastille {
+    background: #D71F27;
+    color: #FFFFFF;
+    border-radius: 999px;
+    padding: 0.05em 0.3em;
+    margin-left: 0.08em;
+    font-family: inherit;
+    font-weight: inherit;
+    white-space: nowrap;
+}
+</style>
+"""
+
+# Titre de la page : le logotype. aria-label garde le nom lu par un lecteur d'écran : « readrun ».
+TITRE_LOGO = '<h1 class="readrun-titre" aria-label="readrun">read<span class="readrun-pastille">run</span></h1>'
+
+AVERTISSEMENT_RELECTURE ="Relis chaque correction : le programme vérifie la forme des mots, pas leur sens."
 LIGNES_APERCU_TABLEAU = 20
 
 
@@ -339,9 +373,10 @@ def afficher_resultats(etat):
 # ---------------------------------------------------------------------------
 
 st.set_page_config(page_title="readrun", page_icon=":material/description:")
+st.markdown(STYLE_CHARTE, unsafe_allow_html=True)
 initialiser_session()
 
-st.title("readrun")
+st.markdown(TITRE_LOGO, unsafe_allow_html=True)
 st.markdown(
     "Assistant documentaire : il analyse, vérifie, corrige, structure et synthétise "
     "un document, puis te laisse exporter le résultat."

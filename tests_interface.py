@@ -7,6 +7,7 @@ l'attribut du module : remplacer cet attribut suffit.
 """
 
 import os
+import re
 import sys
 from pathlib import Path
 from types import SimpleNamespace
@@ -150,8 +151,13 @@ def sans_exception(at):
 
 def test_a():
     at = ouvrir()
-    ok("a. la page se charge sans exception", sans_exception(at) and at.title[0].value == "readrun",
-       at.exception)
+    # Le titre est le logotype HTML (« read » + pastille « run ») : on vérifie que son texte,
+    # balises retirées, et son nom accessible (aria-label) sont toujours « readrun ».
+    titres = [m.value for m in at.markdown if 'class="readrun-titre"' in m.value]
+    texte_titre = re.sub(r"<[^>]+>", "", titres[0]) if titres else None
+    ok("a. la page se charge sans exception",
+       sans_exception(at) and texte_titre == "readrun" and 'aria-label="readrun"' in titres[0],
+       at.exception or titres)
 
 
 def test_b():

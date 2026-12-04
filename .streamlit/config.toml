@@ -1,0 +1,9 @@
+# Charte graphique de readrun (couleurs allrun), appliquée par Streamlit au démarrage.
+[theme]
+base = "light"
+primaryColor = "#D71F27"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF1F3"
+textColor = "#02314D"
+# Valeur documentée par Streamlit : « sans-serif » (avec un trait d'union).
+font = "sans-serif"
