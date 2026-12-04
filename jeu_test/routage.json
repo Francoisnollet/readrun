@@ -1,0 +1,221 @@
+[
+  {
+    "demande": "Corrige les fautes",
+    "taches": [
+      "corriger"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Corrige et fais une synthèse",
+    "taches": [
+      "corriger"
+    ],
+    "taches_apres": [
+      "synthetiser"
+    ],
+    "ambigu": false
+  },
+  {
+    "demande": "Génère un rapport complet",
+    "taches": [
+      "analyser",
+      "verifier",
+      "corriger"
+    ],
+    "taches_apres": [
+      "structurer",
+      "synthetiser"
+    ],
+    "ambigu": false
+  },
+  {
+    "demande": "peux-tu structurer et vérifier stp ?",
+    "taches": [
+      "verifier",
+      "structurer"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Que contient ce fichier ?",
+    "taches": [
+      "analyser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Résume ce document",
+    "taches": [
+      "synthetiser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Fais-moi un plan du document",
+    "taches": [
+      "structurer"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Vérifie le texte",
+    "taches": [
+      "verifier"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Relis et corrige",
+    "taches": [
+      "corriger"
+    ],
+    "taches_apres": [],
+    "ambigu": true
+  },
+  {
+    "demande": "Corrige les fautes puis structure le document",
+    "taches": [
+      "corriger"
+    ],
+    "taches_apres": [
+      "structurer"
+    ],
+    "ambigu": false
+  },
+  {
+    "demande": "Analyse, vérifie et résume",
+    "taches": [
+      "analyser",
+      "verifier",
+      "synthetiser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Je veux tout : analyse, vérification, correction, plan et résumé",
+    "taches": [
+      "analyser",
+      "verifier",
+      "corriger"
+    ],
+    "taches_apres": [
+      "structurer",
+      "synthetiser"
+    ],
+    "ambigu": false
+  },
+  {
+    "demande": "Y a-t-il des erreurs dans ce document ?",
+    "taches": [
+      "verifier"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Signale les fautes sans les corriger",
+    "taches": [
+      "verifier"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Corrige, vérifie et résume",
+    "taches": [
+      "verifier",
+      "corriger"
+    ],
+    "taches_apres": [
+      "synthetiser"
+    ],
+    "ambigu": false
+  },
+  {
+    "demande": "Quelle est la capitale de la France ?",
+    "taches": [
+      "analyser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Écris-moi un poème",
+    "taches": [
+      "analyser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "corrige stp",
+    "taches": [
+      "corriger"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Peux-tu me dire de quoi parle ce texte ?",
+    "taches": [
+      "analyser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Organise ce document en parties et fais-en un résumé",
+    "taches": [
+      "structurer",
+      "synthetiser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Traduis ce texte en anglais",
+    "taches": [
+      "analyser"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Fais un rapport complet sans corriger",
+    "taches": [
+      "analyser",
+      "verifier",
+      "structurer",
+      "synthetiser"
+    ],
+    "taches_apres": [],
+    "ambigu": true
+  },
+  {
+    "demande": "Vérifie et corrige, rien d'autre",
+    "taches": [
+      "verifier",
+      "corriger"
+    ],
+    "taches_apres": [],
+    "ambigu": false
+  },
+  {
+    "demande": "Résume puis corrige",
+    "taches": [
+      "corriger"
+    ],
+    "taches_apres": [
+      "synthetiser"
+    ],
+    "ambigu": false
+  }
+]

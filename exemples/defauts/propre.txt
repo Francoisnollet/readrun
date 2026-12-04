@@ -1,0 +1,5 @@
+La bibliothèque municipale ouvre ses portes à 9 h et les ferme à 18 h.
+
+Chaque lecteur peut emprunter cinq livres pendant trois semaines.
+
+Les ouvrages rendus en retard sont signalés par un courriel.

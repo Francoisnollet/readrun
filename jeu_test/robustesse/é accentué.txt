@@ -1,0 +1,3 @@
+Un fichier au nom accentué.
+
+Il doit être lu normalement.

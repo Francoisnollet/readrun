@@ -1,0 +1,23 @@
+{
+  "parties": [
+    {
+      "theme": "Contexte de l'association",
+      "premier_bloc": "B1"
+    },
+    {
+      "theme": "Activités de l'année",
+      "premier_bloc": "B4"
+    },
+    {
+      "theme": "Perspectives",
+      "premier_bloc": "B9"
+    }
+  ],
+  "faits_cles": [
+    "230 adhérents",
+    "48 familles",
+    "600 personnes",
+    "12 500 euros",
+    "25 élèves"
+  ]
+}

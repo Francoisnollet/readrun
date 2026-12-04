@@ -1,0 +1,98 @@
+{
+  "rapport_ecole.txt": {
+    "parties": [
+      {
+        "theme": "Contexte du bâtiment",
+        "premier_bloc": "B1"
+      },
+      {
+        "theme": "Travaux réalisés",
+        "premier_bloc": "B5"
+      },
+      {
+        "theme": "Résultats",
+        "premier_bloc": "B9"
+      }
+    ],
+    "faits_cles": [
+      "210 élèves",
+      "180 kWh",
+      "120 mètres carrés",
+      "650 000 euros",
+      "45 %",
+      "28 000 euros"
+    ]
+  },
+  "rapport_bus.txt": {
+    "parties": [
+      {
+        "theme": "Présentation de la ligne",
+        "premier_bloc": "B1"
+      },
+      {
+        "theme": "Fréquentation",
+        "premier_bloc": "B4"
+      },
+      {
+        "theme": "Perspectives",
+        "premier_bloc": "B9"
+      }
+    ],
+    "faits_cles": [
+      "14 arrêts",
+      "9 kilomètres",
+      "15 minutes",
+      "310 000 voyageurs",
+      "92 %",
+      "1,2 million d'euros"
+    ]
+  },
+  "rapport_football.txt": {
+    "parties": [
+      {
+        "theme": "Effectifs",
+        "premier_bloc": "B1"
+      },
+      {
+        "theme": "Résultats sportifs",
+        "premier_bloc": "B5"
+      },
+      {
+        "theme": "Finances",
+        "premier_bloc": "B9"
+      }
+    ],
+    "faits_cles": [
+      "340 licenciés",
+      "220 joueurs",
+      "58 buts",
+      "48 équipes",
+      "95 000 euros",
+      "12 000 euros"
+    ]
+  },
+  "rapport_tourisme.txt": {
+    "parties": [
+      {
+        "theme": "Fréquentation",
+        "premier_bloc": "B1"
+      },
+      {
+        "theme": "Hébergement",
+        "premier_bloc": "B5"
+      },
+      {
+        "theme": "Actions de l'office",
+        "premier_bloc": "B9"
+      }
+    ],
+    "faits_cles": [
+      "52 000 visiteurs",
+      "18 %",
+      "4 nuits",
+      "1 450 lits",
+      "81 %",
+      "35 kilomètres"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+resultats_evaluation.txt
+exports/
+jeu_test/tableaux/t_gros.csv
+resultats_evaluation.json
+.claude/
+CLAUDE.md

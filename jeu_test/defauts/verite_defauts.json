@@ -1,0 +1,264 @@
+{
+  "fautes_1.txt": {
+    "genre": "fautes",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "offre"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "a voix"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "ces"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "élargit"
+      }
+    ],
+    "texte_corrige": "La bibliothèque municipale de Valmont a rouvert ses portes en septembre après huit mois de travaux.\n\nLes nouveaux rayonnages, installés au premier étage par une entreprise locale, offrent plus de place aux romans.\n\nL'espace jeunesse a été entièrement repensé pour accueillir les classes de l'école voisine.\n\nChaque mercredi, une animatrice lit des contes à voix haute pour les plus petits.\n\nLe fonds documentaire compte désormais 18 000 ouvrages et 2 400 disques.\n\nLes lecteurs peuvent réserver leurs livres en ligne et les retirer à l'accueil.\n\nLa directrice présente ses remerciements à toute l'équipe.\n\nLes horaires d'ouverture ont été élargis le samedi matin.\n\nUne fête d'inauguration est prévue le 14 octobre à partir de 15 heures."
+  },
+  "fautes_2.txt": {
+    "genre": "fautes",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "partit"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "et balisé"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "securite"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "est publiée"
+      }
+    ],
+    "texte_corrige": "Le club de randonnée des Trois Vallées compte cette année 85 adhérents.\n\nLes sorties ont lieu un dimanche sur deux, quel que soit le temps.\n\nAu printemps, les marcheurs sont partis vers le plateau de Lente pour une boucle de 22 kilomètres.\n\nLe parcours est balisé en jaune et ne présente aucune difficulté technique.\n\nLes guides bénévoles connaissent la région depuis longtemps et partagent volontiers leur expérience.\n\nUne sortie de nuit a été organisée en juillet pour observer les étoiles.\n\nLa sécurité reste la priorité : chaque groupe emporte une trousse de secours.\n\nLes cotisations servent à financer l'assurance et le matériel commun.\n\nLes enfants de moins de douze ans doivent être accompagnés d'un adulte.\n\nLes photos des randonnées, prises par plusieurs membres du bureau, sont publiées chaque mois sur le site internet du club."
+  },
+  "fautes_3.txt": {
+    "genre": "fautes",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "on également"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "a été prévenue"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "confié"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "eclairage"
+      }
+    ],
+    "texte_corrige": "Le gymnase Jean-Moulin sera fermé du 3 au 28 février pour des travaux de rénovation.\n\nLa toiture, abîmée par les orages de l'été dernier, doit être entièrement refaite.\n\nLes vestiaires ont également besoin d'une remise en état.\n\nLes associations sportives qui utilisent la salle ont été prévenues par courrier.\n\nPendant la fermeture, les entraînements auront lieu dans la salle polyvalente du collège.\n\nLe coût total des travaux est estimé à 180 000 euros.\n\nLes travaux ont été confiés à deux entreprises de la commune.\n\nUn nouvel éclairage permettra de réduire la consommation d'électricité.\n\nLa région finance une partie du chantier dans le cadre de son programme d'aide aux équipements sportifs.\n\nLa réouverture est prévue le lundi 3 mars."
+  },
+  "fautes_4.txt": {
+    "genre": "fautes",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "vient"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "ses"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "il à"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "et tenu"
+      }
+    ],
+    "texte_corrige": "Le marché de producteurs se tient chaque samedi matin sur la place de l'Église.\n\nEnviron vingt exposants y vendent des fruits, des légumes, du fromage et du pain.\n\nTous les produits proposés viennent de fermes situées à moins de 40 kilomètres.\n\nLes clients apprécient le contact direct avec ceux qui cultivent ces légumes.\n\nLe marché a été créé en 2015 à l'initiative de quatre agriculteurs.\n\nDepuis, il a beaucoup grandi.\n\nLes emballages en plastique y sont interdits depuis l'an dernier.\n\nUn stand de dégustation est tenu chaque mois par un producteur différent.\n\nLa mairie envisage d'ouvrir un second marché le mercredi après-midi."
+  },
+  "fautes_5.txt": {
+    "genre": "fautes",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "choisit"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "a l'entrée"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "a reçu"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "reunissent"
+      }
+    ],
+    "texte_corrige": "Le conseil municipal des jeunes s'est réuni pour la première fois le 9 novembre.\n\nIl rassemble vingt collégiens élus par leurs camarades pour deux ans.\n\nLes jeunes élus ont choisi trois priorités pour leur mandat.\n\nLa première concerne la propreté des abords du collège.\n\nLa deuxième porte sur la création d'une piste cyclable à l'entrée de la ville.\n\nLa troisième vise à organiser une collecte de jouets avant les fêtes.\n\nLes propositions, présentées au maire au cours d'une séance publique, ont reçu un accueil favorable.\n\nLe budget alloué au conseil des jeunes s'élève à 5 000 euros par an.\n\nLes élus se réunissent une fois par mois dans la salle du conseil."
+  },
+  "incoherences_1.txt": {
+    "genre": "incoherences",
+    "defauts": [
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "19 au 21"
+      },
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "55"
+      }
+    ]
+  },
+  "incoherences_2.txt": {
+    "genre": "incoherences",
+    "defauts": [
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "Sophie"
+      },
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "quinze"
+      }
+    ]
+  },
+  "incoherences_3.txt": {
+    "genre": "incoherences",
+    "defauts": [
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "48"
+      },
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "10"
+      }
+    ]
+  },
+  "manques_1.txt": {
+    "genre": "manques",
+    "defauts": [
+      {
+        "categorie": "manque",
+        "extrait_attendu": "Deux raisons ont motivé ce choix :"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "15 000"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "pendant les"
+      }
+    ]
+  },
+  "manques_2.txt": {
+    "genre": "manques",
+    "defauts": [
+      {
+        "categorie": "manque",
+        "extrait_attendu": "et les"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "4,50"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "Les nouveautés de la saison sont les suivantes :"
+      }
+    ]
+  },
+  "manques_3.txt": {
+    "genre": "manques",
+    "defauts": [
+      {
+        "categorie": "manque",
+        "extrait_attendu": "semaine sur"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "112"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "Trois consignes sont à respecter pour le tri :"
+      }
+    ]
+  },
+  "mixte_1.txt": {
+    "genre": "mixte",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "investit"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "on été"
+      },
+      {
+        "categorie": "manque",
+        "extrait_attendu": "d'un nouveau"
+      },
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "29"
+      }
+    ],
+    "texte_corrige": "La troupe de théâtre amateur Les Tréteaux prépare son nouveau spectacle pour le printemps.\n\nLa pièce choisie est une comédie en trois actes écrite par un auteur de la région.\n\nLes répétitions ont lieu chaque jeudi soir dans la salle des fêtes.\n\nLes quatorze comédiens de la troupe se sont beaucoup investis dans ce projet.\n\nLes costumes ont été cousus par les membres de l'atelier couture.\n\nLa première représentation aura lieu le samedi 22 mars à 20 h 30.\n\nLes billets seront vendus au prix de 8 euros, et l'entrée sera gratuite pour les moins de douze ans.\n\nLes bénéfices serviront à financer l'achat d'un nouveau\n\nLe metteur en scène espère attirer au moins 300 spectateurs sur l'ensemble des représentations.\n\nNe manquez pas la première, le samedi 29 mars à 20 h 30 !"
+  },
+  "mixte_2.txt": {
+    "genre": "mixte",
+    "defauts": [
+      {
+        "categorie": "faute",
+        "extrait_attendu": "a envoyer"
+      },
+      {
+        "categorie": "faute",
+        "extrait_attendu": "et bénévole"
+      },
+      {
+        "categorie": "incoherence",
+        "extrait_attendu": "12"
+      }
+    ],
+    "texte_corrige": "La médiathèque propose un atelier informatique destiné aux seniors.\n\nLes séances ont lieu le mardi de 14 heures à 16 heures.\n\nChaque groupe compte au maximum 8 participants, pour un suivi personnalisé.\n\nLes participants apprennent à envoyer des courriels et à faire des démarches en ligne.\n\nL'animateur, un ancien professeur de mathématiques, est bénévole depuis trois ans.\n\nDes ordinateurs portables sont prêtés pendant les séances.\n\nL'inscription est gratuite mais obligatoire auprès de l'accueil.\n\nLes retours des participants sont très positifs.\n\nComme les groupes sont limités à 12 personnes, il est conseillé de s'inscrire tôt."
+  },
+  "propre_1.txt": {
+    "genre": "propre",
+    "defauts": []
+  },
+  "propre_2.txt": {
+    "genre": "propre",
+    "defauts": []
+  },
+  "propre_3.txt": {
+    "genre": "propre",
+    "defauts": []
+  },
+  "piege_1.txt": {
+    "genre": "piege",
+    "defauts": [],
+    "texte_corrige": "La réunion de la copropriété s'est tenue le mardi 5 mars, et la réunion a duré deux heures, ce qui est une durée assez longue pour une réunion.\n\nBeaucoup de copropriétaires étaient là, et il y avait aussi des copropriétaires qui avaient donné un pouvoir à un voisin.\n\nLe syndic a présenté les comptes, puis le syndic a présenté le budget, puis le syndic a répondu aux questions.\n\nLa réalisation de la vérification des comptes par le conseil syndical a permis la validation de ces comptes par l'assemblée.\n\nPour le ravalement, en fait, tout le monde était d'accord, donc ça a été voté assez vite.\n\nLes travaux de ravalement commenceront au printemps, et les travaux de ravalement dureront environ trois mois, d'après ce que l'entreprise a dit au syndic.\n\nLa réparation de l'ascenseur a coûté deux mille euros, et ce montant a été jugé raisonnable par la plupart des personnes présentes à la réunion.\n\nPour le local à vélos, il a été décidé de l'agrandir, mais rien n'a été décidé sur la manière de le faire.\n\nLa prochaine réunion, qui sera la dernière réunion de l'année, aura lieu en décembre."
+  },
+  "piege_2.txt": {
+    "genre": "piege",
+    "defauts": [],
+    "texte_corrige": "Il est porté à la connaissance de l'ensemble du personnel que la cafétéria sera fermée lundi.\n\nCette fermeture, qui est une fermeture exceptionnelle, est due à des travaux de peinture.\n\nLa prise de la décision de fermeture a été faite après la consultation de l'équipe d'entretien.\n\nLes agents qui le souhaitent pourront déjeuner dans la salle de réunion du rez-de-chaussée, et cette salle sera ouverte de midi à quatorze heures, ce qui laisse le temps de déjeuner.\n\nDes chaises supplémentaires y ont été apportées ce matin par l'équipe technique.\n\nBon, ce n'est pas idéal, mais c'est une solution simple et pas chère.\n\nLes personnes qui ont des questions peuvent s'adresser au secrétariat, qui répondra à leurs questions.\n\nNous vous remercions par avance de votre compréhension, et nous vous remercions aussi de votre patience.\n\nLa cafétéria rouvrira normalement mardi à 7 h 30."
+  }
+}

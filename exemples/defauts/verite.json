@@ -1,0 +1,41 @@
+{
+  "fautes.txt": [
+    {
+      "categorie": "faute",
+      "extrait": "ont présenter"
+    },
+    {
+      "categorie": "faute",
+      "extrait": "sont arrivé"
+    },
+    {
+      "categorie": "faute",
+      "extrait": "reunion"
+    }
+  ],
+  "manques.txt": [
+    {
+      "categorie": "manque",
+      "extrait": "annoncé que"
+    },
+    {
+      "categorie": "manque",
+      "extrait": "Trois raisons expliquent ce choix"
+    },
+    {
+      "categorie": "manque",
+      "extrait": "4 500"
+    }
+  ],
+  "incoherences.txt": [
+    {
+      "categorie": "incoherence",
+      "extrait": "14 mars"
+    },
+    {
+      "categorie": "incoherence",
+      "extrait": "vingt-cinq participants attendus"
+    }
+  ],
+  "propre.txt": []
+}

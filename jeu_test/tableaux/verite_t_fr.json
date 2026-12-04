@@ -1,0 +1,44 @@
+{
+  "Nom": {
+    "type": "texte",
+    "nb_vides": 0,
+    "nb_distinctes": 14,
+    "minimum": null,
+    "maximum": null
+  },
+  "Age": {
+    "type": "entier",
+    "nb_vides": 3,
+    "nb_distinctes": 32,
+    "minimum": 19,
+    "maximum": 80
+  },
+  "Montant": {
+    "type": "décimal",
+    "nb_vides": 0,
+    "nb_distinctes": 50,
+    "minimum": 139.95,
+    "maximum": 4968.31
+  },
+  "Date_iso": {
+    "type": "date",
+    "nb_vides": 0,
+    "nb_distinctes": 48,
+    "minimum": null,
+    "maximum": null
+  },
+  "Date_fr": {
+    "type": "date",
+    "nb_vides": 0,
+    "nb_distinctes": 48,
+    "minimum": null,
+    "maximum": null
+  },
+  "Code": {
+    "type": "texte",
+    "nb_vides": 0,
+    "nb_distinctes": 45,
+    "minimum": null,
+    "maximum": null
+  }
+}

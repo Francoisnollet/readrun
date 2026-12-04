@@ -1,0 +1,37 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	lire(lire)
+	routeur(routeur)
+	aiguilleur(aiguilleur)
+	analyser(analyser)
+	verifier(verifier)
+	corriger(corriger)
+	structurer(structurer)
+	synthetiser(synthetiser)
+	validation(validation)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> lire;
+	aiguilleur -. &nbsp;FIN&nbsp; .-> __end__;
+	aiguilleur -.-> analyser;
+	aiguilleur -.-> corriger;
+	aiguilleur -.-> structurer;
+	aiguilleur -.-> synthetiser;
+	aiguilleur -. &nbsp;VALIDATION&nbsp; .-> validation;
+	aiguilleur -.-> verifier;
+	analyser --> aiguilleur;
+	corriger --> aiguilleur;
+	lire -. &nbsp;ERREUR&nbsp; .-> __end__;
+	lire -. &nbsp;ROUTEUR&nbsp; .-> routeur;
+	routeur --> aiguilleur;
+	structurer --> aiguilleur;
+	synthetiser --> aiguilleur;
+	verifier --> aiguilleur;
+	validation --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
